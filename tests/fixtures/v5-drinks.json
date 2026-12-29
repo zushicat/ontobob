@@ -1,0 +1,112 @@
+{
+  "schemaVersion": 5,
+  "id": "doc_drinks",
+  "name": "Drinks",
+  "classes": [
+    {
+      "id": "c_person",
+      "name": "Person"
+    },
+    {
+      "id": "c_pet",
+      "name": "Pet"
+    },
+    {
+      "id": "c_water",
+      "name": "Water"
+    }
+  ],
+  "individuals": [
+    {
+      "id": "i_tom",
+      "name": "Tom"
+    },
+    {
+      "id": "i_rex",
+      "name": "Rex"
+    },
+    {
+      "id": "i_aqua",
+      "name": "Aqua"
+    }
+  ],
+  "properties": [
+    {
+      "id": "p_drinks",
+      "name": "drinks"
+    }
+  ],
+  "propertyConnections": [
+    {
+      "id": "pc_person_water",
+      "propertyId": "p_drinks",
+      "domainId": "c_person",
+      "rangeId": "c_water"
+    },
+    {
+      "id": "pc_pet_water",
+      "propertyId": "p_drinks",
+      "domainId": "c_pet",
+      "rangeId": "c_water"
+    }
+  ],
+  "classLinks": [],
+  "memberships": [
+    {
+      "id": "m_tom_person",
+      "individualId": "i_tom",
+      "classId": "c_person"
+    },
+    {
+      "id": "m_rex_pet",
+      "individualId": "i_rex",
+      "classId": "c_pet"
+    }
+  ],
+  "assertions": [
+    {
+      "id": "a_tom_drinks_aqua",
+      "subjectId": "i_tom",
+      "propertyId": "p_drinks",
+      "objectId": "i_aqua"
+    },
+    {
+      "id": "a_rex_drinks_aqua",
+      "subjectId": "i_rex",
+      "propertyId": "p_drinks",
+      "objectId": "i_aqua"
+    }
+  ],
+  "positions": [
+    {
+      "nodeId": "c_person",
+      "x": -440,
+      "y": -170
+    },
+    {
+      "nodeId": "c_pet",
+      "x": -440,
+      "y": 70
+    },
+    {
+      "nodeId": "c_water",
+      "x": 200,
+      "y": -50
+    },
+    {
+      "nodeId": "i_tom",
+      "x": -440,
+      "y": 200
+    },
+    {
+      "nodeId": "i_rex",
+      "x": -440,
+      "y": 360
+    },
+    {
+      "nodeId": "i_aqua",
+      "x": 200,
+      "y": 200
+    }
+  ]
+}

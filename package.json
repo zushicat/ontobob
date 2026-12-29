@@ -1,0 +1,31 @@
+{
+  "name": "ontobob",
+  "version": "0.7.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite --port 3070 --strictPort",
+    "typecheck": "tsc --noEmit",
+    "build": "tsc --noEmit && vite build",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "lint": "eslint src tests",
+    "browser": "node tests/browser.mjs"
+  },
+  "dependencies": {
+    "lucide-react": "1.82.0",
+    "react": "19.3.0",
+    "react-dom": "19.3.0"
+  },
+  "devDependencies": {
+    "@types/react": "19",
+    "@types/react-dom": "19",
+    "eslint": "9",
+    "playwright": "latest",
+    "prettier": "3",
+    "typescript": "5.9.3",
+    "typescript-eslint": "8",
+    "vite": "8.4.0",
+    "vitest": "5.1.2"
+  }
+}

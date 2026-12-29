@@ -1,0 +1,165 @@
+{
+  "schemaVersion": 5,
+  "id": "doc_pets",
+  "name": "Pets",
+  "classes": [
+    {
+      "id": "c_dog",
+      "name": "Dog"
+    },
+    {
+      "id": "c_person",
+      "name": "Person"
+    },
+    {
+      "id": "c_pet",
+      "name": "Pet"
+    },
+    {
+      "id": "c_cat",
+      "name": "Cat"
+    }
+  ],
+  "individuals": [
+    {
+      "id": "i_tom",
+      "name": "Tom"
+    },
+    {
+      "id": "i_rex",
+      "name": "Rex"
+    },
+    {
+      "id": "i_felix",
+      "name": "Felix"
+    },
+    {
+      "id": "i_pips",
+      "name": "Pips"
+    }
+  ],
+  "properties": [
+    {
+      "id": "p_owns",
+      "name": "owns",
+      "inverseOfId": "p_is_owned_by"
+    },
+    {
+      "id": "p_is_owned_by",
+      "name": "isOwnedBy",
+      "inverseOfId": "p_owns"
+    }
+  ],
+  "propertyConnections": [
+    {
+      "id": "pc_owns",
+      "propertyId": "p_owns",
+      "domainId": "c_person",
+      "rangeId": "c_pet"
+    },
+    {
+      "id": "pc_is_owned_by",
+      "propertyId": "p_is_owned_by",
+      "domainId": "c_pet",
+      "rangeId": "c_person"
+    }
+  ],
+  "classLinks": [
+    {
+      "id": "cl_dog_pet",
+      "kind": "subclass",
+      "sourceId": "c_dog",
+      "targetId": "c_pet"
+    },
+    {
+      "id": "cl_cat_pet",
+      "kind": "subclass",
+      "sourceId": "c_cat",
+      "targetId": "c_pet"
+    },
+    {
+      "id": "cl_person_pet",
+      "kind": "disjoint",
+      "sourceId": "c_person",
+      "targetId": "c_pet"
+    }
+  ],
+  "memberships": [
+    {
+      "id": "m_tom_person",
+      "individualId": "i_tom",
+      "classId": "c_person"
+    },
+    {
+      "id": "m_rex_dog",
+      "individualId": "i_rex",
+      "classId": "c_dog"
+    },
+    {
+      "id": "m_felix_cat",
+      "individualId": "i_felix",
+      "classId": "c_cat"
+    },
+    {
+      "id": "m_pips_cat",
+      "individualId": "i_pips",
+      "classId": "c_cat"
+    }
+  ],
+  "assertions": [
+    {
+      "id": "a_tom_owns_rex",
+      "subjectId": "i_tom",
+      "propertyId": "p_owns",
+      "objectId": "i_rex"
+    },
+    {
+      "id": "a_tom_owns_felix",
+      "subjectId": "i_tom",
+      "propertyId": "p_owns",
+      "objectId": "i_felix"
+    }
+  ],
+  "positions": [
+    {
+      "nodeId": "c_dog",
+      "x": 380.43521881103516,
+      "y": 274.53448486328125
+    },
+    {
+      "nodeId": "c_person",
+      "x": 176.46568298339844,
+      "y": 134.87789916992188
+    },
+    {
+      "nodeId": "c_pet",
+      "x": 378.4559631347656,
+      "y": 133.5413589477539
+    },
+    {
+      "nodeId": "c_cat",
+      "x": 537.7265625,
+      "y": 274.84733963012695
+    },
+    {
+      "nodeId": "i_tom",
+      "x": 181.1253662109375,
+      "y": 356.7059631347656
+    },
+    {
+      "nodeId": "i_rex",
+      "x": 381.9819793701172,
+      "y": 438.0500946044922
+    },
+    {
+      "nodeId": "i_felix",
+      "x": 515.8706359863281,
+      "y": 434.4394073486328
+    },
+    {
+      "nodeId": "i_pips",
+      "x": 667.261474609375,
+      "y": 425.75148010253906
+    }
+  ]
+}

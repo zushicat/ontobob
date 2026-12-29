@@ -1,0 +1,134 @@
+{
+  "schemaVersion": 5,
+  "id": "doc_data_pipeline",
+  "name": "Data pipeline",
+  "classes": [
+    {
+      "id": "c_asset",
+      "name": "Asset"
+    },
+    {
+      "id": "c_table",
+      "name": "Table"
+    },
+    {
+      "id": "c_dashboard",
+      "name": "Dashboard"
+    }
+  ],
+  "individuals": [
+    {
+      "id": "i_raw_orders",
+      "name": "raw_orders"
+    },
+    {
+      "id": "i_stg_orders",
+      "name": "stg_orders"
+    },
+    {
+      "id": "i_fct_revenue",
+      "name": "fct_revenue"
+    },
+    {
+      "id": "i_exec_dashboard",
+      "name": "exec_dashboard"
+    }
+  ],
+  "properties": [
+    {
+      "id": "p_depends_on",
+      "name": "dependsOn",
+      "transitive": true
+    }
+  ],
+  "propertyConnections": [],
+  "classLinks": [
+    {
+      "id": "cl_table_asset",
+      "kind": "subclass",
+      "sourceId": "c_table",
+      "targetId": "c_asset"
+    },
+    {
+      "id": "cl_dashboard_asset",
+      "kind": "subclass",
+      "sourceId": "c_dashboard",
+      "targetId": "c_asset"
+    },
+    {
+      "id": "cl_dashboard_table",
+      "kind": "disjoint",
+      "sourceId": "c_dashboard",
+      "targetId": "c_table"
+    }
+  ],
+  "memberships": [
+    {
+      "id": "m_raw_table",
+      "individualId": "i_raw_orders",
+      "classId": "c_table"
+    },
+    {
+      "id": "m_exec_dashboard",
+      "individualId": "i_exec_dashboard",
+      "classId": "c_dashboard"
+    }
+  ],
+  "assertions": [
+    {
+      "id": "a_stg_raw",
+      "subjectId": "i_stg_orders",
+      "propertyId": "p_depends_on",
+      "objectId": "i_raw_orders"
+    },
+    {
+      "id": "a_fct_stg",
+      "subjectId": "i_fct_revenue",
+      "propertyId": "p_depends_on",
+      "objectId": "i_stg_orders"
+    },
+    {
+      "id": "a_exec_fct",
+      "subjectId": "i_exec_dashboard",
+      "propertyId": "p_depends_on",
+      "objectId": "i_fct_revenue"
+    }
+  ],
+  "positions": [
+    {
+      "nodeId": "c_asset",
+      "x": 400,
+      "y": 50
+    },
+    {
+      "nodeId": "c_table",
+      "x": 112.04197692871094,
+      "y": 167.0539093017578
+    },
+    {
+      "nodeId": "c_dashboard",
+      "x": 717.655029296875,
+      "y": 168.09877014160156
+    },
+    {
+      "nodeId": "i_raw_orders",
+      "x": 109.92366027832031,
+      "y": 400.1455078125
+    },
+    {
+      "nodeId": "i_stg_orders",
+      "x": 300.2218322753906,
+      "y": 399.2032165527344
+    },
+    {
+      "nodeId": "i_fct_revenue",
+      "x": 500,
+      "y": 400
+    },
+    {
+      "nodeId": "i_exec_dashboard",
+      "x": 722.3831176757812,
+      "y": 397.0610656738281
+    }
+  ]
+}

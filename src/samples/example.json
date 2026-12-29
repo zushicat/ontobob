@@ -1,0 +1,243 @@
+{
+  "schemaVersion": 5,
+  "id": "2a87bb9d-b8d6-4067-8979-3241360964af",
+  "name": "Example",
+  "classes": [
+    {
+      "id": "e2dacd5d-c8d2-4906-865b-6534a24a639b",
+      "name": "Person"
+    },
+    {
+      "id": "34e35df8-2ba4-48f5-93cb-08e040e57ff1",
+      "name": "Pet"
+    },
+    {
+      "id": "bbebc7a2-e1b9-4883-a640-08060ff8e8f5",
+      "name": "Dog"
+    },
+    {
+      "id": "e5446a3b-2498-439e-b951-95804bc41481",
+      "name": "Cat"
+    },
+    {
+      "id": "34294f9b-95e9-458c-8d28-7469aa4db087",
+      "name": "Water"
+    },
+    {
+      "id": "44276cee-c070-4a2f-b948-be378305f694",
+      "name": "Car"
+    }
+  ],
+  "individuals": [
+    {
+      "id": "bd4cbd69-2931-480b-9aef-193988ade157",
+      "name": "Peter"
+    },
+    {
+      "id": "cda70259-4996-452b-99d7-41bfa3eda198",
+      "name": "Tap Water"
+    },
+    {
+      "id": "c0f4fd85-9d13-444d-9636-4e572c599520",
+      "name": "Sparkly"
+    },
+    {
+      "id": "7d6555f0-c18a-4936-b15d-45bd16ba0d94",
+      "name": "Rex"
+    },
+    {
+      "id": "07b3b407-135c-4535-84dd-47e78b7a0810",
+      "name": "Fluffy"
+    },
+    {
+      "id": "8031e070-67ce-4fb6-996c-1c45c6fc40a0",
+      "name": "Hundu Deluxe"
+    }
+  ],
+  "properties": [
+    {
+      "id": "81758ef9-4c3f-4605-97ef-a997fcf3435f",
+      "name": "owns"
+    },
+    {
+      "id": "3f052794-87df-4133-bda1-98a219036e6d",
+      "name": "drinks"
+    },
+    {
+      "id": "2d29fc71-a391-45dc-bd11-38b7c9cf424d",
+      "name": "drives"
+    }
+  ],
+  "propertyConnections": [
+    {
+      "id": "6dfff457-05ca-470c-8081-dc208fbe23ea",
+      "propertyId": "81758ef9-4c3f-4605-97ef-a997fcf3435f",
+      "domainId": "e2dacd5d-c8d2-4906-865b-6534a24a639b",
+      "rangeId": "34e35df8-2ba4-48f5-93cb-08e040e57ff1"
+    },
+    {
+      "id": "55e1b21c-981c-4af1-b4f3-c7e35f26891d",
+      "propertyId": "3f052794-87df-4133-bda1-98a219036e6d",
+      "domainId": "e2dacd5d-c8d2-4906-865b-6534a24a639b",
+      "rangeId": "34294f9b-95e9-458c-8d28-7469aa4db087"
+    },
+    {
+      "id": "050d01e5-b27f-45cb-b6b7-81fb242680f7",
+      "propertyId": "3f052794-87df-4133-bda1-98a219036e6d",
+      "domainId": "34e35df8-2ba4-48f5-93cb-08e040e57ff1",
+      "rangeId": "34294f9b-95e9-458c-8d28-7469aa4db087"
+    },
+    {
+      "id": "d2f13f31-326e-42b1-b54b-6d5549329e0a",
+      "propertyId": "2d29fc71-a391-45dc-bd11-38b7c9cf424d",
+      "domainId": "e2dacd5d-c8d2-4906-865b-6534a24a639b",
+      "rangeId": "44276cee-c070-4a2f-b948-be378305f694"
+    }
+  ],
+  "classLinks": [
+    {
+      "id": "655bbdb3-5278-4398-bf67-c3c1b48a7adc",
+      "kind": "subclass",
+      "sourceId": "bbebc7a2-e1b9-4883-a640-08060ff8e8f5",
+      "targetId": "34e35df8-2ba4-48f5-93cb-08e040e57ff1"
+    },
+    {
+      "id": "3812652f-02d1-4a5b-b86e-cf92815ad2b4",
+      "kind": "subclass",
+      "sourceId": "e5446a3b-2498-439e-b951-95804bc41481",
+      "targetId": "34e35df8-2ba4-48f5-93cb-08e040e57ff1"
+    },
+    {
+      "id": "d01e4d77-f460-468e-9542-e5fbc085e6a6",
+      "kind": "disjoint",
+      "sourceId": "34e35df8-2ba4-48f5-93cb-08e040e57ff1",
+      "targetId": "e2dacd5d-c8d2-4906-865b-6534a24a639b"
+    }
+  ],
+  "memberships": [
+    {
+      "id": "36708644-053f-4f4b-8f7a-eabe39c8e68b",
+      "individualId": "cda70259-4996-452b-99d7-41bfa3eda198",
+      "classId": "34294f9b-95e9-458c-8d28-7469aa4db087"
+    },
+    {
+      "id": "50199a2b-03a4-43dd-bee3-85ed06da3188",
+      "individualId": "c0f4fd85-9d13-444d-9636-4e572c599520",
+      "classId": "34294f9b-95e9-458c-8d28-7469aa4db087"
+    },
+    {
+      "id": "47e9cbd1-a144-4ddb-85eb-7a6e1cec5b76",
+      "individualId": "7d6555f0-c18a-4936-b15d-45bd16ba0d94",
+      "classId": "bbebc7a2-e1b9-4883-a640-08060ff8e8f5"
+    },
+    {
+      "id": "92e431b2-31b3-428b-9a8a-03f6c6ddf78c",
+      "individualId": "07b3b407-135c-4535-84dd-47e78b7a0810",
+      "classId": "e5446a3b-2498-439e-b951-95804bc41481"
+    },
+    {
+      "id": "6ab3e334-8aa0-442a-975d-4947198f8197",
+      "individualId": "8031e070-67ce-4fb6-996c-1c45c6fc40a0",
+      "classId": "44276cee-c070-4a2f-b948-be378305f694"
+    },
+    {
+      "id": "8115cece-7037-4828-8320-ffb244e79ebc",
+      "individualId": "bd4cbd69-2931-480b-9aef-193988ade157",
+      "classId": "e2dacd5d-c8d2-4906-865b-6534a24a639b"
+    }
+  ],
+  "assertions": [
+    {
+      "id": "f4a4a18d-2090-466d-ad98-cb75e1a6fd18",
+      "subjectId": "bd4cbd69-2931-480b-9aef-193988ade157",
+      "propertyId": "3f052794-87df-4133-bda1-98a219036e6d",
+      "objectId": "c0f4fd85-9d13-444d-9636-4e572c599520"
+    },
+    {
+      "id": "eb91601d-6a92-43ad-bd03-bcdad3a66950",
+      "subjectId": "bd4cbd69-2931-480b-9aef-193988ade157",
+      "propertyId": "81758ef9-4c3f-4605-97ef-a997fcf3435f",
+      "objectId": "7d6555f0-c18a-4936-b15d-45bd16ba0d94"
+    },
+    {
+      "id": "713bd048-ac11-4105-abf4-17550bb69835",
+      "subjectId": "07b3b407-135c-4535-84dd-47e78b7a0810",
+      "propertyId": "3f052794-87df-4133-bda1-98a219036e6d",
+      "objectId": "cda70259-4996-452b-99d7-41bfa3eda198"
+    },
+    {
+      "id": "ea12a4bd-be76-4fa2-a4a8-64ab0551f8fa",
+      "subjectId": "bd4cbd69-2931-480b-9aef-193988ade157",
+      "propertyId": "2d29fc71-a391-45dc-bd11-38b7c9cf424d",
+      "objectId": "8031e070-67ce-4fb6-996c-1c45c6fc40a0"
+    },
+    {
+      "id": "45c43e6d-65ac-496d-b7ed-6ef1c576baa5",
+      "subjectId": "07b3b407-135c-4535-84dd-47e78b7a0810",
+      "propertyId": "2d29fc71-a391-45dc-bd11-38b7c9cf424d",
+      "objectId": "8031e070-67ce-4fb6-996c-1c45c6fc40a0"
+    }
+  ],
+  "positions": [
+    {
+      "nodeId": "e2dacd5d-c8d2-4906-865b-6534a24a639b",
+      "x": -196.3203125,
+      "y": -203.01171875
+    },
+    {
+      "nodeId": "34e35df8-2ba4-48f5-93cb-08e040e57ff1",
+      "x": -196.296875,
+      "y": 23.7734375
+    },
+    {
+      "nodeId": "bbebc7a2-e1b9-4883-a640-08060ff8e8f5",
+      "x": -283.1796875,
+      "y": 218.98046875
+    },
+    {
+      "nodeId": "e5446a3b-2498-439e-b951-95804bc41481",
+      "x": -121.93359375,
+      "y": 221.02734375
+    },
+    {
+      "nodeId": "34294f9b-95e9-458c-8d28-7469aa4db087",
+      "x": 257.5078125,
+      "y": -197.4521971722541
+    },
+    {
+      "nodeId": "bd4cbd69-2931-480b-9aef-193988ade157",
+      "x": -700.4808675165093,
+      "y": -210.55036881008053
+    },
+    {
+      "nodeId": "cda70259-4996-452b-99d7-41bfa3eda198",
+      "x": 257.5078125,
+      "y": -22.87890625
+    },
+    {
+      "nodeId": "c0f4fd85-9d13-444d-9636-4e572c599520",
+      "x": 257.8701267056649,
+      "y": -351.57416589679445
+    },
+    {
+      "nodeId": "7d6555f0-c18a-4936-b15d-45bd16ba0d94",
+      "x": -293.8487606783173,
+      "y": 401.150892950491
+    },
+    {
+      "nodeId": "07b3b407-135c-4535-84dd-47e78b7a0810",
+      "x": -124.3858128948326,
+      "y": 404.7877045388662
+    },
+    {
+      "nodeId": "44276cee-c070-4a2f-b948-be378305f694",
+      "x": -196.4376848956038,
+      "y": -492.56210983007117
+    },
+    {
+      "nodeId": "8031e070-67ce-4fb6-996c-1c45c6fc40a0",
+      "x": -472.7603532361481,
+      "y": -490.65603289181115
+    }
+  ]
+}

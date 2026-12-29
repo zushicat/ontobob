@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 5,
+  "id": "doc_isolated_focus",
+  "name": "Isolated focus",
+  "classes": [{ "id": "c_person", "name": "Person" }],
+  "individuals": [
+    { "id": "i_tom", "name": "Tom" },
+    { "id": "i_solo", "name": "Solo" }
+  ],
+  "properties": [],
+  "propertyConnections": [],
+  "classLinks": [],
+  "memberships": [
+    { "id": "m_tom_person", "individualId": "i_tom", "classId": "c_person" }
+  ],
+  "assertions": [],
+  "positions": [
+    { "nodeId": "c_person", "x": -200, "y": 0 },
+    { "nodeId": "i_tom", "x": 140, "y": 0 },
+    { "nodeId": "i_solo", "x": -200, "y": 190 }
+  ]
+}

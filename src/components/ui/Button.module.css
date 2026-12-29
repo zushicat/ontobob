@@ -1,0 +1,155 @@
+.button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  min-height: 36px;
+  padding: 0 12px;
+  border: 1px solid transparent;
+  border-radius: 8px;
+  font-weight: 550;
+  white-space: nowrap;
+  color: var(--ink);
+}
+
+.button:disabled {
+  opacity: 0.32;
+  cursor: default;
+}
+
+.button:hover:not(:disabled) {
+  background: var(--sand-soft);
+}
+
+.button svg {
+  width: 18px;
+  height: 18px;
+}
+
+.active,
+.active:hover:not(:disabled) {
+  background: var(--clay-face-selected);
+  color: var(--ink);
+}
+
+.primary {
+  background: var(--accent);
+  color: var(--ink);
+  border-color: var(--accent);
+  font-weight: 550;
+}
+
+.primary:hover:not(:disabled) {
+  background: var(--deep-olive);
+  color: var(--canvas);
+  border-color: var(--deep-olive);
+}
+
+.dark {
+  background: var(--deep-olive);
+  color: var(--canvas);
+  border-color: var(--deep-olive);
+  font-weight: 550;
+}
+
+.dark:hover:not(:disabled) {
+  background: var(--accent);
+  color: var(--ink);
+  border-color: var(--accent);
+}
+
+.danger {
+  background: var(--danger-soft);
+  color: var(--danger);
+  border-color: var(--danger);
+  font-weight: 550;
+}
+
+.danger:hover:not(:disabled) {
+  background: var(--danger);
+  color: var(--surface);
+}
+
+.outline {
+  border: 1px solid var(--line);
+  background: var(--surface);
+}
+
+.outline:hover:not(:disabled) {
+  background: var(--sand-soft);
+}
+
+.toneTeal {
+  color: var(--deep-olive);
+}
+
+.toneAmber {
+  color: var(--accent-strong);
+}
+
+.toneDanger {
+  color: var(--danger);
+}
+
+.toneDanger:hover:not(:disabled) {
+  background: var(--danger-soft);
+}
+
+/* v0.7 revision 2 — soft-clay action button (Reasoner start/stop) */
+.button.clay {
+  border-color: transparent;
+  border-radius: 999px;
+  background-color: var(--clay-face);
+  background-image: var(--clay-sheen);
+  box-shadow: var(--clay-rest-shadow);
+  color: var(--ink);
+  transition:
+    background-color 140ms ease,
+    box-shadow 160ms ease,
+    color 140ms ease,
+    transform 80ms ease;
+}
+
+/* Sticky-touch hover: reset to rest outside the hover media query. */
+.button.clay:hover:not(:disabled):not(:active) {
+  background-color: var(--clay-face);
+  background-image: var(--clay-sheen);
+  box-shadow: var(--clay-rest-shadow);
+}
+
+@media (hover: hover) {
+  .button.clay:hover:not(:disabled):not(:active) {
+    background-color: var(--clay-face-hover);
+    background-image: var(--clay-sheen-strong);
+    box-shadow: var(--clay-hover-shadow);
+  }
+}
+
+.button.clay:active:not(:disabled) {
+  box-shadow: var(--clay-pressed-shadow);
+  transform: translateY(1px);
+}
+
+.button.clay:not(.active):active:not(:disabled) {
+  background-color: var(--clay-face-pressed);
+  background-image: var(--clay-sheen);
+}
+
+/* Running the reasoner = latched, like a layer that is on (white). */
+.button.clay.active,
+.button.clay.active:hover:not(:disabled):not(:active) {
+  background-color: var(--clay-face-latched);
+  background-image: var(--clay-sheen-strong);
+  box-shadow: var(--clay-latched-shadow);
+  color: var(--ink);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .button.clay {
+    transition: none;
+  }
+
+  .button.clay:active:not(:disabled) {
+    transform: none;
+  }
+}

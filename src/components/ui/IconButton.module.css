@@ -1,0 +1,108 @@
+.iconButton {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex: none;
+  width: 36px;
+  min-height: 36px;
+  padding: 0;
+  border-radius: 8px;
+  color: var(--ink);
+}
+
+.iconButton:hover:not(:disabled) {
+  background: var(--icon-hover, var(--sand-soft));
+  color: var(--ink);
+}
+
+.iconButton:disabled {
+  opacity: 0.32;
+  cursor: default;
+}
+
+.iconButton svg {
+  width: 20px;
+  height: 20px;
+  stroke-width: 1.8;
+}
+
+.active,
+.active:hover:not(:disabled) {
+  background: var(--clay-face-selected);
+  color: var(--ink);
+}
+
+.active svg {
+  fill: none;
+  stroke-width: 2;
+}
+
+.danger {
+  color: var(--danger);
+}
+
+.danger:hover:not(:disabled) {
+  background: var(--danger-soft);
+  color: var(--danger);
+}
+
+/* v0.7 soft-clay variant — used only by the top chrome */
+.iconButton.clay {
+  border-radius: 999px;
+  background-color: var(--clay-face);
+  background-image: var(--clay-sheen);
+  box-shadow: var(--clay-rest-shadow);
+  transition:
+    background-color 140ms ease,
+    box-shadow 160ms ease,
+    color 140ms ease,
+    transform 80ms ease;
+}
+
+/* The legacy .iconButton:hover rule is not gated by (hover: hover), so a
+   touch tap can leave a sticky hover background over the clay face. Rest is
+   the default: re-assert it for sticky hover; hover-capable devices override
+   this with the hover face in the media query below. */
+.iconButton.clay:not(.active):not(:active):hover:not(:disabled) {
+  background-color: var(--clay-face);
+  background-image: var(--clay-sheen);
+  box-shadow: var(--clay-rest-shadow);
+  color: var(--ink);
+}
+
+@media (hover: hover) {
+  .iconButton.clay:not(.active):not(:active):hover:not(:disabled) {
+    background-color: var(--clay-face-hover);
+    background-image: var(--clay-sheen-strong);
+    box-shadow: var(--clay-hover-shadow);
+    color: var(--ink);
+  }
+}
+
+.iconButton.clay.active,
+.iconButton.clay.active:hover:not(:disabled):not(:active) {
+  background-color: var(--clay-face-latched);
+  background-image: var(--clay-sheen-selected);
+  box-shadow: var(--clay-latched-shadow);
+  color: var(--accent);
+}
+
+.iconButton.clay:active:not(:disabled) {
+  box-shadow: var(--clay-pressed-shadow);
+  transform: translateY(1px);
+}
+
+.iconButton.clay:not(.active):active:not(:disabled) {
+  background-color: var(--clay-face-pressed);
+  background-image: var(--clay-sheen);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .iconButton.clay {
+    transition: none;
+  }
+
+  .iconButton.clay:active:not(:disabled) {
+    transform: none;
+  }
+}

@@ -1,0 +1,50 @@
+.bar.bar {
+  position: fixed;
+  z-index: 32;
+  display: flex;
+  align-items: center;
+  padding: 3px;
+  transform: translateX(-50%);
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  box-shadow: var(--shadow-card);
+  pointer-events: none;
+}
+
+.bar button {
+  pointer-events: auto;
+}
+
+.popover.popover {
+  pointer-events: auto;
+  position: absolute;
+  top: calc(100% + 10px);
+  left: 50%;
+  z-index: 19;
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  min-width: 190px;
+  padding: 8px;
+  transform: translateX(-50%);
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: 16px;
+  box-shadow: var(--shadow-card);
+}
+
+.popoverButton {
+  justify-content: flex-start;
+  width: 100%;
+  min-height: 34px;
+  padding: 0 10px;
+  font-size: 13px;
+  font-weight: 500;
+}
+
+.popoverButton svg {
+  width: 16px;
+  height: 16px;
+  color: var(--deep-olive);
+}

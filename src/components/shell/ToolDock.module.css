@@ -1,0 +1,31 @@
+.dock {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  gap: 2px;
+  padding: 4px;
+  background: linear-gradient(
+    180deg,
+    var(--clay-well-top),
+    var(--clay-well-bottom)
+  );
+  border: 0;
+  border-radius: 999px;
+  box-shadow: var(--clay-well-shadow);
+  pointer-events: auto;
+}
+
+.dock svg {
+  width: 20px;
+  height: 20px;
+}
+
+.divider {
+  border: 0;
+  flex: none;
+  width: 1px;
+  height: 24px;
+  margin: 0 4px;
+  background: var(--clay-rule);
+  box-shadow: 1px 0 0 var(--clay-rule-highlight);
+}

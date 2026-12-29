@@ -1,0 +1,185 @@
+.label {
+  position: absolute;
+  z-index: 2;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 4px;
+  min-height: 26px;
+  max-width: 160px;
+  padding: 0 10px;
+  transform: translate(-50%, -50%);
+  background: var(--surface);
+  color: var(--ink);
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  box-shadow: var(--shadow-sm);
+  font-size: 12px;
+  font-weight: 600;
+  white-space: nowrap;
+  transition:
+    background 140ms ease,
+    border-color 140ms ease,
+    color 140ms ease,
+    opacity 140ms ease;
+}
+
+.label:hover {
+  background: var(--surface);
+  border-color: var(--line-strong);
+}
+
+.property {
+  color: var(--deep-olive);
+}
+
+.assertion,
+.membership {
+  color: var(--ink);
+  background: var(--individual-soft);
+  border-color: var(--individual-line);
+  font-size: 11px;
+  font-weight: 500;
+  min-height: 22px;
+  padding: 0 8px;
+}
+
+.assertion:hover,
+.membership:hover {
+  background: var(--individual-soft);
+  border-color: var(--individual-edge);
+}
+
+.inferred {
+  --inferred-ink: var(--inferred);
+  --inferred-wash: var(--inferred-soft);
+  color: var(--inferred-ink);
+  background: var(--inferred-wash);
+  border: 1px dotted var(--inferred-ink);
+}
+
+.inferred.issue {
+  --inferred-ink: var(--danger-strong);
+  --inferred-wash: var(--danger-soft);
+}
+
+.inferred:hover {
+  background: var(--inferred-wash);
+  border-color: var(--inferred-ink);
+}
+
+.name {
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.rule {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex: none;
+  width: 13px;
+  height: 13px;
+  color: var(--deep-olive);
+}
+
+.rule svg {
+  width: 11px;
+  height: 11px;
+}
+
+.sibling,
+.sibling:hover {
+  border-color: var(--deep-olive);
+  color: var(--deep-olive);
+}
+
+.selected,
+.selected:hover {
+  color: var(--ink);
+  border-color: var(--accent-strong);
+  box-shadow:
+    0 0 0 1px var(--accent-strong),
+    var(--shadow-sm);
+}
+
+.highlighted,
+.highlighted:hover {
+  background: var(--accent-soft);
+  border-color: var(--accent-strong);
+}
+
+.focused {
+  outline: 2px solid var(--accent-strong);
+  outline-offset: 2px;
+}
+
+.label.connected {
+  color: var(--ink);
+  border-color: var(--accent-strong);
+  border-width: 1.5px;
+  box-shadow:
+    0 0 0 1px var(--accent-strong),
+    var(--shadow-sm);
+}
+
+.inferred.selected,
+.inferred.selected:hover {
+  color: var(--inferred-ink);
+  background: var(--inferred-wash);
+  border: 1px dotted var(--inferred-ink);
+  box-shadow:
+    0 0 0 1px var(--inferred-ink),
+    var(--shadow-sm);
+}
+
+.inferred.sibling,
+.inferred.sibling:hover {
+  color: var(--inferred-ink);
+  background: var(--inferred-wash);
+  border-color: var(--inferred-ink);
+}
+
+.label.inferred.connected {
+  color: var(--inferred-ink);
+  background: var(--inferred-wash);
+  border: 1.5px dotted var(--inferred-ink);
+  box-shadow:
+    0 0 0 1px var(--inferred-ink),
+    var(--shadow-sm);
+}
+
+.label.inferred.highlighted,
+.label.inferred.highlighted:hover {
+  color: var(--inferred-ink);
+  background: var(--inferred-wash);
+  border-color: var(--inferred-ink);
+}
+
+.label.inferred.focused {
+  outline: 2px solid var(--inferred-ink);
+  outline-offset: 2px;
+}
+
+.label.dimmed {
+  opacity: 0.16;
+}
+
+.label.dimmed:hover {
+  opacity: 0.55;
+}
+
+.label.dimmed:focus-visible {
+  opacity: 1;
+}
+
+.label.sibling,
+.label.sibling.dimmed {
+  opacity: 1;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .label {
+    transition: none;
+  }
+}

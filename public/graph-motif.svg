@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 210" fill="none">
+  <defs>
+    <filter id="card-shadow" x="-30%" y="-30%" width="160%" height="180%">
+      <feDropShadow dx="0" dy="4" stdDeviation="5" flood-color="#2D3F1D" flood-opacity="0.10"/>
+    </filter>
+    <filter id="hex-shadow" x="-50%" y="-50%" width="200%" height="220%">
+      <feDropShadow dx="0" dy="4" stdDeviation="6" flood-color="#2D3F1D" flood-opacity="0.14"/>
+    </filter>
+  </defs>
+  <path d="M152 58C186 58 180 92 200 99" stroke="#2D3F1D" stroke-width="1.5" stroke-linecap="round"/>
+  <path d="M152 152C186 152 180 118 200 111" stroke="#2D3F1D" stroke-width="1.5" stroke-linecap="round"/>
+  <path d="M239 103H292" stroke="#C2410C" stroke-width="1.5" stroke-linecap="round" stroke-dasharray="4 6"/>
+  <g filter="url(#card-shadow)">
+    <rect x="28" y="38" width="124" height="40" rx="12" fill="#FFFFFF"/>
+    <rect x="28" y="132" width="124" height="40" rx="12" fill="#FFFFFF"/>
+    <rect x="292" y="83" width="104" height="40" rx="12" fill="#FFFFFF"/>
+  </g>
+  <rect x="40" y="49" width="18" height="18" rx="5" fill="#F5F1E8"/>
+  <rect x="45" y="54" width="8" height="8" rx="2" stroke="#2D3F1D" stroke-width="1.4"/>
+  <rect x="40" y="143" width="18" height="18" rx="5" fill="#F5F1E8"/>
+  <rect x="45" y="148" width="8" height="8" rx="2" stroke="#2D3F1D" stroke-width="1.4"/>
+  <rect x="304" y="94" width="18" height="18" rx="5" fill="#F5F1E8"/>
+  <rect x="309" y="99" width="8" height="8" rx="2" stroke="#2D3F1D" stroke-width="1.4"/>
+  <text x="67" y="63" fill="#252F1C" font-family="Inter, system-ui, sans-serif" font-size="12.5" font-weight="600">Person</text>
+  <text x="67" y="157" fill="#252F1C" font-family="Inter, system-ui, sans-serif" font-size="12.5" font-weight="600">Pet</text>
+  <text x="331" y="108" fill="#252F1C" font-family="Inter, system-ui, sans-serif" font-size="12.5" font-weight="600">Water</text>
+  <g filter="url(#hex-shadow)">
+    <path d="M220 82L238 92.5V113.5L220 124L202 113.5V92.5Z" fill="#FF6A3D"/>
+  </g>
+  <circle cx="151" cy="58" r="2.5" fill="#FF6A3D"/>
+  <circle cx="151" cy="152" r="2.5" fill="#FF6A3D"/>
+  <circle cx="292" cy="103" r="2.5" fill="#FF6A3D"/>
+</svg>

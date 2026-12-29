@@ -1,0 +1,95 @@
+{
+  "name": "Data pipeline",
+  "savedAt": "2026-12-18T11:40:06.177Z",
+  "positions": {
+    "Asset": [
+      400,
+      50
+    ],
+    "Table": [
+      112.04197692871094,
+      167.0539093017578
+    ],
+    "Dashboard": [
+      717.655029296875,
+      168.09877014160156
+    ],
+    "raw_orders": [
+      109.92366027832031,
+      400.1455078125
+    ],
+    "stg_orders": [
+      300.2218322753906,
+      399.2032165527344
+    ],
+    "fct_revenue": [
+      500,
+      400
+    ],
+    "exec_dashboard": [
+      722.3831176757812,
+      397.0610656738281
+    ]
+  },
+  "world": {
+    "classes": [
+      "Asset",
+      "Table",
+      "Dashboard"
+    ],
+    "individuals": [
+      "raw_orders",
+      "stg_orders",
+      "fct_revenue",
+      "exec_dashboard"
+    ],
+    "properties": [
+      {
+        "id": "dependsOn",
+        "transitive": true
+      }
+    ],
+    "facts": [
+      {
+        "s": "Table",
+        "p": "subClassOf",
+        "o": "Asset"
+      },
+      {
+        "s": "Dashboard",
+        "p": "subClassOf",
+        "o": "Asset"
+      },
+      {
+        "s": "Table",
+        "p": "disjointWith",
+        "o": "Dashboard"
+      },
+      {
+        "s": "raw_orders",
+        "p": "type",
+        "o": "Table"
+      },
+      {
+        "s": "exec_dashboard",
+        "p": "type",
+        "o": "Dashboard"
+      },
+      {
+        "s": "stg_orders",
+        "p": "dependsOn",
+        "o": "raw_orders"
+      },
+      {
+        "s": "fct_revenue",
+        "p": "dependsOn",
+        "o": "stg_orders"
+      },
+      {
+        "s": "exec_dashboard",
+        "p": "dependsOn",
+        "o": "fct_revenue"
+      }
+    ]
+  }
+}

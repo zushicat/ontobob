@@ -1,0 +1,27 @@
+.board {
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+  overflow: clip;
+  overflow-anchor: none;
+  touch-action: none;
+  user-select: none;
+  background-color: var(--canvas);
+  background-image: none;
+}
+
+.world {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  width: 0;
+  height: 0;
+}
+
+.wires {
+  position: absolute;
+  overflow: visible;
+  pointer-events: none;
+  width: 1px;
+  height: 1px;
+}

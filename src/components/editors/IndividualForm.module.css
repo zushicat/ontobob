@@ -1,0 +1,22 @@
+.classes {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.membershipList {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.membershipButton,
+.addMembership {
+  min-height: 32px;
+  padding: 0 10px;
+  font-size: 13px;
+}
+
+.addMembership {
+  align-self: flex-start;
+}

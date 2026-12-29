@@ -1,0 +1,109 @@
+.wire {
+  pointer-events: none;
+  color: var(--deep-olive);
+}
+
+.trace {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+.property,
+.subclass {
+  /* color: var(--deep-olive); */
+  color: var(--line-green);
+}
+
+.assertion,
+.membership {
+  color: var(--individual);
+}
+
+.disjoint {
+  color: var(--muted);
+}
+
+.inferred {
+  --inferred-ink: var(--inferred);
+  color: var(--inferred-ink);
+}
+
+.inferred.issue {
+  --inferred-ink: var(--danger);
+}
+
+.sibling {
+  color: var(--deep-olive);
+}
+
+.selected {
+  color: var(--accent-strong);
+}
+
+.highlighted,
+.focused {
+  color: var(--accent-strong);
+}
+
+.hit {
+  fill: none;
+  stroke: transparent;
+  stroke-width: 18;
+  pointer-events: stroke;
+  cursor: pointer;
+}
+
+.terminals {
+  pointer-events: none;
+}
+
+.wire {
+  transition: opacity 140ms ease;
+}
+
+.wire.connected {
+  color: var(--accent-strong);
+  opacity: 1;
+}
+
+.wire.inferred.selected,
+.wire.inferred.sibling,
+.wire.inferred.connected,
+.wire.inferred.highlighted,
+.wire.inferred.focused {
+  color: var(--inferred-ink);
+}
+
+.wire.inferred .trace {
+  animation: inferred-flow 1.1s linear infinite;
+}
+
+@keyframes inferred-flow {
+  to {
+    stroke-dashoffset: var(--inferred-offset);
+  }
+}
+
+.wire.dimmed {
+  opacity: 0.16;
+}
+
+.wire.sibling {
+  opacity: 1;
+}
+
+.ports {
+  pointer-events: none;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .wire {
+    transition: none;
+  }
+
+  .wire.inferred .trace {
+    animation: none;
+  }
+}

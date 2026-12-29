@@ -1,0 +1,112 @@
+{
+  "name": "Pets",
+  "savedAt": "2026-12-18T12:48:16.743Z",
+  "positions": {
+    "Dog": [
+      380.43521881103516,
+      274.53448486328125
+    ],
+    "Person": [
+      176.46568298339844,
+      134.87789916992188
+    ],
+    "Tom": [
+      181.1253662109375,
+      356.7059631347656
+    ],
+    "Rex": [
+      381.9819793701172,
+      438.0500946044922
+    ],
+    "Pet": [
+      378.4559631347656,
+      133.5413589477539
+    ],
+    "Felix": [
+      515.8706359863281,
+      434.4394073486328
+    ],
+    "Cat": [
+      537.7265625,
+      274.84733963012695
+    ],
+    "Pips": [
+      667.261474609375,
+      425.75148010253906
+    ]
+  },
+  "world": {
+    "classes": [
+      "Dog",
+      "Person",
+      "Pet",
+      "Cat"
+    ],
+    "individuals": [
+      "Tom",
+      "Rex",
+      "Felix",
+      "Pips"
+    ],
+    "properties": [
+      {
+        "id": "owns",
+        "domain": "Person",
+        "range": "Pet"
+      },
+      {
+        "id": "isOwnedBy",
+        "domain": "Pet",
+        "range": "Person",
+        "inverseOf": "owns"
+      }
+    ],
+    "facts": [
+      {
+        "s": "Tom",
+        "p": "type",
+        "o": "Person"
+      },
+      {
+        "s": "Rex",
+        "p": "type",
+        "o": "Dog"
+      },
+      {
+        "s": "Dog",
+        "p": "subClassOf",
+        "o": "Pet"
+      },
+      {
+        "s": "Pet",
+        "p": "disjointWith",
+        "o": "Person"
+      },
+      {
+        "s": "Tom",
+        "p": "owns",
+        "o": "Rex"
+      },
+      {
+        "s": "Cat",
+        "p": "subClassOf",
+        "o": "Pet"
+      },
+      {
+        "s": "Felix",
+        "p": "type",
+        "o": "Cat"
+      },
+      {
+        "s": "Tom",
+        "p": "owns",
+        "o": "Felix"
+      },
+      {
+        "s": "Pips",
+        "p": "type",
+        "o": "Cat"
+      }
+    ]
+  }
+}

@@ -1,0 +1,133 @@
+:root {
+  /* Ground and surfaces */
+  --canvas: #f5f1e8;
+  --surface: #ffffff;
+  --sand: #dbd3c7;
+  --sand-soft: #ebe6dc;
+  --sage: #b5b6a4;
+  --sage-soft: #e4e5db;
+  --taupe: #b5a796;
+
+  /* Structure and ink */
+  --deep-olive: #2d3f1d;
+  --olive-soft: #e8ebdd;
+  --ink: #252f1c;
+  --muted: #605950;
+  --line: #dbd3c7;
+  --line-strong: #b5a796;
+
+  /* Individual layer (revision 3) */
+  --individual: #c29f95;
+  /* fact + membership wire */
+  --individual-soft: #f1ac97;
+  /* fact + membership pill fill */
+  --individual-line: #c7a196;
+  /* fact + membership pill border */
+  --individual-face: #ff6a3d;
+  /* individual capsule fill (same hex as --accent) */
+  --individual-edge: #a84425;
+  /* individual capsule border */
+
+  /* Selected node surfaces (revision 1) */
+  --selected-surface: #e6e1d8;
+  --selected-individual: #c2410c;
+  /* selected capsule — its text switches to --surface */
+
+  /* Inferred facts (revision 2) */
+  /* --inferred: #1b6e45;
+  --inferred-soft: #e4f2e9; */
+  --inferred: #ff6a3d;
+  --inferred-soft: #ffe9e0;
+
+  /* Signal (orange) and semantics */
+  --accent: #ff6a3d;
+  --accent-strong: #c2410c;
+  --accent-soft: #ffe9e0;
+  --danger: #cb3434;
+  --danger-soft: #fae6e3;
+  /* Issue-marked inference text (revision 2) */
+  --danger-strong: #9f2727;
+
+  /* Categorical fills — never functional text/lines */
+  --cat-rose: #c99495;
+  --cat-blue: #8eabb7;
+  --cat-sage: #8db49d;
+  --cat-taupe: #b5a796;
+
+  --line-green: #77945d;
+
+  /* Focus, shadows, type, layout */
+  --focus-ring: 2px solid var(--accent-strong);
+  --shadow-sm: 0 1px 2px rgb(45 63 29 / .06), 0 3px 8px rgb(45 63 29 / .06);
+  --shadow-md: 0 1px 2px rgb(45 63 29 / .06), 0 8px 22px rgb(45 63 29 / .09);
+  /* Floating cards over the canvas (revision 5) */
+  --shadow-card:
+    0 2px 4px rgb(45 63 29 / .07),
+    0 10px 22px rgb(45 63 29 / .10),
+    0 24px 48px rgb(45 63 29 / .16);
+  /* Floating top chrome (revision 4; framed clusters revision 5) */
+  --top-chrome-y: 12px;
+  --top-chrome-x: 22px;
+  --top-chrome-control: 44px;
+  --top-chrome-h: 64px;
+  --font: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Arial, sans-serif;
+  --font-serif: "Crimson Pro", Georgia, "Times New Roman", serif;
+  --sheet-max-height: 60dvh;
+  --sheet-offset: 6px;
+
+  /* Soft-clay top chrome (v0.7) */
+  --clay-well-top: #ede8dc;
+  --clay-well-bottom: #f2eee4;
+
+  --clay-face: #f5f0e7;
+  /* resting pebble */
+  --clay-face-hover: #fdfbf6;
+  --clay-face-latched: #fffefb;
+  /* pressed layer / open title */
+  --clay-face-selected: #f08a2e;
+  /* open tool, open Reason/OWL, selected toggles */
+  --clay-face-danger: #fdf4f0;
+  /* save warning */
+  --clay-face-pressed: #ebe5d9;
+
+  --clay-sheen:
+    linear-gradient(180deg, rgb(255 255 255 / .72), rgb(255 255 255 / 0) 58%);
+  --clay-sheen-strong:
+    linear-gradient(180deg, rgb(255 255 255 / .90), rgb(255 255 255 / 0) 58%);
+  --clay-sheen-selected:
+    linear-gradient(180deg, rgb(255 255 255 / .30), rgb(255 255 255 / 0) 55%);
+
+  --clay-well-shadow:
+    inset 0 2px 4px rgb(82 63 38 / .16),
+    inset 0 1px 1px rgb(82 63 38 / .08),
+    inset 0 -1px 0 rgb(255 255 255 / .85),
+    0 1px 0 rgb(255 255 255 / .55);
+  --clay-rest-shadow:
+    inset 0 1px 0 rgb(255 255 255 / .85),
+    inset 0 -1px 0 rgb(82 63 38 / .06),
+    0 1px 1px rgb(74 56 30 / .10),
+    0 2px 3px rgb(74 56 30 / .06);
+  --clay-hover-shadow:
+    inset 0 1px 0 rgb(255 255 255 / .98),
+    inset 0 -1px 0 rgb(82 63 38 / .05),
+    0 1px 1px rgb(74 56 30 / .10),
+    0 3px 6px rgb(74 56 30 / .12);
+  --clay-latched-shadow:
+    inset 0 1px 0 rgb(255 255 255 / 1),
+    inset 0 -1px 0 rgb(82 63 38 / .07),
+    0 1px 1px rgb(74 56 30 / .11),
+    0 3px 7px rgb(74 56 30 / .14);
+  --clay-pressed-shadow:
+    inset 0 2px 4px rgb(74 56 30 / .20),
+    inset 0 -1px 0 rgb(255 255 255 / .55);
+
+  --clay-rule: rgb(82 63 38 / .16);
+  --clay-rule-highlight: rgb(255 255 255 / .65);
+}
+
+@media (max-width: 640px) {
+  :root {
+    --top-chrome-x: 10px;
+    --top-chrome-h: 116px;
+  }
+}

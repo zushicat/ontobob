@@ -1,0 +1,115 @@
+.group {
+  display: inline-flex;
+  align-items: center;
+  gap: 2px;
+  flex: none;
+  padding: 3px;
+  border: 0;
+  border-radius: 999px;
+  background: linear-gradient(
+    180deg,
+    var(--clay-well-top),
+    var(--clay-well-bottom)
+  );
+  box-shadow: var(--clay-well-shadow);
+}
+
+.segment {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  height: 32px;
+  padding: 0 10px;
+  border-radius: 999px;
+  background-color: var(--clay-face);
+  background-image: var(--clay-sheen);
+  box-shadow: var(--clay-rest-shadow);
+  color: var(--muted);
+  font-size: 13px;
+  font-weight: 550;
+  white-space: nowrap;
+  transition:
+    background-color 140ms ease,
+    box-shadow 160ms ease,
+    color 140ms ease,
+    transform 80ms ease;
+}
+
+@media (hover: hover) {
+  .segment:not([aria-pressed="true"]):not(:active):hover {
+    background-color: var(--clay-face-hover);
+    background-image: var(--clay-sheen-strong);
+    box-shadow: var(--clay-hover-shadow);
+    color: var(--ink);
+  }
+}
+
+.segment[aria-pressed="true"] {
+  background-color: var(--clay-face-latched);
+  background-image: var(--clay-sheen-strong);
+  color: var(--ink);
+  box-shadow: var(--clay-latched-shadow);
+}
+
+.segment:active {
+  box-shadow: var(--clay-pressed-shadow);
+  transform: translateY(1px);
+}
+
+.segment:not([aria-pressed="true"]):active {
+  background-color: var(--clay-face-pressed);
+  background-image: var(--clay-sheen);
+}
+
+.icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex: none;
+}
+
+.icon svg {
+  width: 16px;
+  height: 16px;
+}
+
+.dot {
+  display: block;
+  width: 6px;
+  height: 6px;
+  flex: none;
+  border-radius: 50%;
+  background: var(--taupe);
+  transition: background 140ms ease;
+}
+
+.segment[aria-pressed="true"] .dot {
+  background: var(--accent);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .segment,
+  .dot {
+    transition: none;
+  }
+
+  .segment:active {
+    transform: none;
+  }
+}
+
+@media (max-width: 780px) {
+  .group {
+    gap: 1px;
+  }
+
+  .segment {
+    width: 34px;
+    padding: 0;
+  }
+
+  .label {
+    display: none;
+  }
+}
