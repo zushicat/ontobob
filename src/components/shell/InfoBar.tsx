@@ -45,7 +45,13 @@ export function InfoBar({
           rel="noopener noreferrer"
           style={{ pointerEvents: "auto" }}
         >
-          <img src="/github-icon.svg" alt="GitHub" width={24} height={24} /><span className={styles.text}>Ontobob on github</span>
+          <img
+            src={`${import.meta.env.BASE_URL}github-icon.svg`}
+            alt="GitHub"
+            width={24}
+            height={24}
+          />
+          <span className={styles.text}>Ontobob on github</span>
         </a>
       </div>
     </div>
