@@ -1,5 +1,7 @@
 # Ontobob
-A stupidly simple knwoledge graph building thingy.
+A stupidly simple knowledge graph building thingy.
+
+![ontobob-screenshot.png](docs/ontobob-screenshot.png)
 
 Ontobob is a canvas-first ontology editor with a warm visual
 language: a flat ivory canvas and soft-clay top controls whose wells are
