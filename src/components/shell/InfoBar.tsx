@@ -37,6 +37,17 @@ export function InfoBar({
         <CircleHelp aria-hidden="true" />
       </IconButton>
       <span className={styles.text}>{summary}</span>
+      <span className={styles.text}>v1.0</span>
+      <div>
+        <a
+          href="https://github.com/zushicat/ontobob"
+          target="_blank"
+          rel="noopener noreferrer"
+          style={{ pointerEvents: "auto" }}
+        >
+          <img src="/github-icon.svg" alt="GitHub" width={24} height={24} /><span className={styles.text}>Ontobob on github</span>
+        </a>
+      </div>
     </div>
   );
 }

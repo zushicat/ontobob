@@ -23,6 +23,14 @@
   color: var(--ink);
 }
 
+.infoBar a {
+  pointer-events: auto;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 4px;
+}
+
 .text {
   white-space: nowrap;
 }
